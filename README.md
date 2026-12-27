@@ -2,8 +2,6 @@
 
 I am a Master's student in Computer Science (M2 Big Data, Université Paris 8 – IED), focused on **Data Engineering**: data pipeline design, **Big Data architectures**, **distributed processing**, **data quality** and **automation**.
 
-**I am looking for a 6-month Data Engineer internship starting March 2027 (Île-de-France).**
-
 Recent projects:
 
 - **Lakehouse Bronze/Silver/Gold with Data Quality "as code"**: end-to-end pipeline over 3 heterogeneous sources, **Airflow** DAG of 9 tasks running idempotent **PySpark** jobs, 75 blocking quality rules on 31 million rows.
