@@ -59,15 +59,7 @@ I am open to collaboration on **open-source projects** related to **AI**, **data
 # GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CryZiiiX&theme=midnight-purple&show_icons=true&hide_border=false" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CryZiiiX&theme=midnight-purple&hide_border=false" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CryZiiiX&layout=compact&theme=midnight-purple&hide_border=false" alt="Top Langs" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MaxBronny&theme=midnight-purple&hide_border=false" alt="GitHub Streak" />
 </p>
 
 ---
